@@ -1,2 +1,2 @@
 # LatihanHTML
-Latihan Dasar HTML
+Belajar HTML Dasar
